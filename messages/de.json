@@ -1,0 +1,588 @@
+{
+  "common": {
+    "appName": "PoolMatch",
+    "loading": "Laden...",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "back": "Zurück",
+    "next": "Weiter",
+    "continue": "Fortfahren",
+    "submit": "Absenden",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "all": "Alle",
+    "viewAll": "Alle anzeigen",
+    "learnMore": "Mehr erfahren",
+    "getStarted": "Loslegen",
+    "seeMore": "Mehr sehen",
+    "close": "Schließen",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "currencySymbol": "€",
+    "currency": "EUR"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "aiEstimation": "KI-Schätzung",
+    "myEstimates": "Meine Schätzungen",
+    "myBookings": "Meine Buchungen",
+    "findProviders": "Anbieter finden",
+    "marketplace": "Marktplatz",
+    "messages": "Nachrichten",
+    "settings": "Einstellungen",
+    "support": "Support",
+    "pricing": "Preise",
+    "notifications": "Benachrichtigungen",
+    "profile": "Profil",
+    "logout": "Abmelden"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Willkommen zurück",
+    "subtitle": "Das passiert gerade mit Ihren Pool-Services",
+    "stats": {
+      "totalEstimates": "Gesamte Schätzungen",
+      "activeBookings": "Aktive Buchungen",
+      "completedServices": "Abgeschlossene Services",
+      "savedAmount": "Eingesparter Betrag"
+    },
+    "quickActions": {
+      "title": "Schnellaktionen",
+      "maintenanceEstimate": "Wartungsschätzung",
+      "maintenanceDesc": "KI-gestützte Pool-Gesundheitsanalyse",
+      "constructionQuote": "Bauangebot",
+      "constructionDesc": "Planen Sie Ihren Traumpool"
+    },
+    "recentBookings": "Aktuelle Buchungen",
+    "recentEstimates": "Aktuelle Schätzungen",
+    "noBookings": "Noch keine Buchungen",
+    "noEstimates": "Noch keine Schätzungen",
+    "findProvider": "Anbieter finden",
+    "findProviderDesc": "Durchsuchen Sie verifizierte Fachleute"
+  },
+  "aiEstimation": {
+    "title": "KI-Schätzung",
+    "subtitle": "Erhalten Sie sofortige, genaue Schätzungen durch KI",
+    "whatsIncluded": "Was enthalten ist",
+    "howItWorks": {
+      "title": "So funktioniert unsere KI",
+      "description": "Unsere fortschrittliche KI analysiert Ihre Pool-Fotos und Spezifikationen, um genaue Kostenschätzungen zu liefern. Wir nutzen maschinelles Lernen, das auf Tausenden von Pool-Wartungs- und Bauprojekten trainiert wurde, um Ihnen zuverlässige Preise und Empfehlungen zu geben."
+    },
+    "cards": {
+      "maintenance": {
+        "title": "Pool-Wartung",
+        "description": "Erhalten Sie eine KI-Analyse des Gesundheitszustands Ihres Pools mit Foto-Upload",
+        "features": {
+          "photoAnalysis": "Fotoanalyse",
+          "healthScore": "Gesundheitswert",
+          "recommendations": "Produktempfehlungen",
+          "costEstimate": "Kostenschätzung"
+        }
+      },
+      "construction": {
+        "title": "Pool-Bau",
+        "description": "Erhalten Sie ein detailliertes Angebot für den Bau eines neuen Pools",
+        "features": {
+          "designOptions": "Design-Optionen",
+          "sizeCalculator": "Größenrechner",
+          "equipment": "Ausstattungsauswahl",
+          "costBreakdown": "Vollständige Kostenaufstellung"
+        }
+      },
+      "equipment": {
+        "title": "Geräte-Angebot",
+        "description": "Vergleichen Sie Preise für Pool-Geräte von mehreren Anbietern",
+        "features": {
+          "categoryBrowse": "Nach Kategorie durchsuchen",
+          "priceComparison": "Preisvergleich",
+          "providerMatching": "Anbieter-Matching",
+          "recommendations": "Intelligente Empfehlungen"
+        }
+      }
+    },
+    "maintenance": {
+      "title": "Wartungsschätzung",
+      "description": "Laden Sie Fotos Ihres Pools für eine sofortige KI-Analyse hoch",
+      "uploadTitle": "Pool-Fotos hochladen",
+      "uploadDesc": "Ziehen und ablegen oder klicken zum Hochladen",
+      "analyzing": "Pool wird analysiert...",
+      "results": "Analyseergebnisse",
+      "healthScore": "Gesundheitswert",
+      "issuesFound": "Gefundene Probleme",
+      "recommendations": "Empfehlungen",
+      "estimatedCost": "Geschätzte Kosten",
+      "downloadPdf": "PDF herunterladen",
+      "findProviders": "Anbieter finden",
+      "saveEstimate": "Schätzung speichern",
+      "aiDetectedIssues": "KI-erkannte Probleme",
+      "analyzingPhotos": "Fotos werden analysiert...",
+      "dimensionUnit": "Einheit",
+      "meters": "Meter",
+      "feet": "Fuß",
+      "findMaintenanceProviders": "Wartungsanbieter finden"
+    },
+    "construction": {
+      "title": "Bauangebot",
+      "description": "Erhalten Sie ein Angebot für den Bau Ihres Traumpools",
+      "poolType": "Pool-Typ",
+      "poolSize": "Pool-Größe",
+      "length": "Länge (cm)",
+      "width": "Breite (cm)",
+      "depth": "Tiefe (cm)",
+      "features": "Ausstattung und Extras",
+      "yourQuote": "Ihr Angebot",
+      "totalEstimate": "Gesamtschätzung",
+      "findBuilders": "Bauunternehmen finden",
+      "saveQuote": "Angebot speichern"
+    }
+  },
+  "providers": {
+    "title": "Anbieter finden",
+    "subtitle": "Durchsuchen Sie verifizierte Pool-Fachleute in Ihrer Nähe",
+    "searchPlaceholder": "Anbieter suchen...",
+    "locationPlaceholder": "Standort...",
+    "filters": {
+      "show": "Filter anzeigen",
+      "hide": "Filter ausblenden",
+      "roleType": "Rollentyp",
+      "allRoles": "Alle Rollen",
+      "minRating": "Mindestbewertung",
+      "anyRating": "Jede Bewertung",
+      "maxDistance": "Max. Entfernung"
+    },
+    "tabs": {
+      "overview": "Übersicht",
+      "services": "Services",
+      "projects": "Projekte",
+      "reviews": "Bewertungen"
+    },
+    "found": "Gefunden",
+    "providers": "Anbieter",
+    "verified": "Verifiziert",
+    "licensed": "Lizenziert",
+    "insured": "Versichert",
+    "featured": "Empfohlen",
+    "starting": "ab",
+    "bookService": "Service buchen",
+    "message": "Nachricht",
+    "call": "Anrufen",
+    "responseTime": "Antwortzeit",
+    "completionRate": "Abschlussrate",
+    "experience": "Erfahrung",
+    "availability": "Verfügbarkeit",
+    "about": "Über",
+    "services": "Services",
+    "projects": "Projekte",
+    "reviews": "Bewertungen",
+    "duration": "Dauer",
+    "bookNow": "Jetzt buchen",
+    "noProviders": "Keine Anbieter gefunden",
+    "notFound": "Anbieter nicht gefunden",
+    "backToProviders": "Zurück zu Anbietern",
+    "adjustFilters": "Versuchen Sie, Ihre Filter oder Suchkriterien anzupassen",
+    "resetFilters": "Filter zurücksetzen",
+    "shopEquipmentTitle": "Ausrüstung & Chemikalien kaufen",
+    "shopEquipmentDesc": "Pool-Ausrüstung, Chemikalien und Zubehör von Top-Marken durchstöbern",
+    "browseMarketplace": "Marktplatz durchsuchen"
+  },
+  "bookings": {
+    "title": "Meine Buchungen",
+    "subtitle": "Verwalten Sie Ihre Servicebuchungen",
+    "tabs": {
+      "upcoming": "Anstehend",
+      "completed": "Abgeschlossen",
+      "cancelled": "Storniert"
+    },
+    "status": {
+      "confirmed": "Bestätigt",
+      "pending": "Ausstehend",
+      "completed": "Abgeschlossen",
+      "cancelled": "Storniert"
+    },
+    "notes": "Notizen",
+    "viewProvider": "Anbieter anzeigen",
+    "cancel": "Stornieren",
+    "findProviders": "Anbieter finden",
+    "noBookings": "Keine Buchungen gefunden",
+    "empty": {
+      "upcoming": {
+        "title": "Keine anstehenden Buchungen",
+        "description": "Sie haben keine anstehenden Servicebuchungen"
+      },
+      "completed": {
+        "title": "Keine abgeschlossenen Buchungen",
+        "description": "Sie haben noch keine Buchungen abgeschlossen"
+      },
+      "cancelled": {
+        "title": "Keine stornierten Buchungen",
+        "description": "Sie haben keine stornierten Buchungen"
+      }
+    },
+    "bookingConfirm": {
+      "title": "Service buchen",
+      "step1": "Service wählen",
+      "step2": "Datum & Zeit wählen",
+      "step3": "Zahlungsmethode",
+      "step4": "Bestätigen",
+      "selectService": "Wählen Sie einen Service",
+      "chooseDateTime": "Wählen Sie Datum & Zeit",
+      "date": "Datum",
+      "availableSlots": "Verfügbare Zeitfenster",
+      "additionalNotes": "Zusätzliche Hinweise",
+      "notesPlaceholder": "Besondere Anweisungen oder Anforderungen...",
+      "paymentMethod": "Zahlungsmethode",
+      "savedPaymentMethods": "Gespeicherte Zahlungsmethoden",
+      "addPaymentMethod": "Zahlungsmethode hinzufügen",
+      "orderSummary": "Bestellübersicht",
+      "serviceFee": "Servicegebühr",
+      "total": "Gesamt",
+      "securePayment": "Sichere Zahlung",
+      "securePaymentDesc": "Ihre Zahlungsinformationen sind verschlüsselt und sicher.",
+      "confirmBooking": "Buchung bestätigen",
+      "reviewDetails": "Überprüfen Sie die Details vor der Bestätigung",
+      "confirmAndPay": "Bestätigen & Bezahlen",
+      "bookingConfirmed": "Buchung bestätigt!",
+      "bookingConfirmedDesc": "Ihre Buchung wurde bestätigt.",
+      "viewBookings": "Meine Buchungen anzeigen",
+      "messageProvider": "Anbieter kontaktieren",
+      "backToDashboard": "Zurück zum Dashboard"
+    }
+  },
+  "estimates": {
+    "title": "Meine Schätzungen",
+    "subtitle": "Gespeicherte Schätzungen anzeigen und verwalten",
+    "tabs": {
+      "all": "Alle",
+      "maintenance": "Wartung",
+      "construction": "Bau"
+    },
+    "newEstimate": "Neue Schätzung",
+    "filters": "Filter",
+    "repair": "Reparatur",
+    "allStatus": "Alle Status",
+    "status": {
+      "pending": "Ausstehend",
+      "accepted": "Akzeptiert",
+      "rejected": "Abgelehnt"
+    },
+    "estimatesFound": "Schätzungen gefunden",
+    "healthScore": "Gesundheitspunktzahl",
+    "issues": "Probleme",
+    "more": "weitere",
+    "costBreakdown": "Kostenaufschlüsselung",
+    "products": "Produkte",
+    "moreItems": "weitere Artikel",
+    "findProviders": "Anbieter finden",
+    "noEstimates": "Keine Schätzungen gefunden",
+    "getStarted": "Erstellen Sie Ihre erste KI-gestützte Schätzung",
+    "createEstimate": "Schätzung erstellen",
+    "viewDetails": "Details anzeigen",
+    "downloadPdf": "PDF herunterladen"
+  },
+  "messages": {
+    "title": "Nachrichten",
+    "subtitle": "Chatten Sie mit Ihren Serviceanbietern",
+    "unread": "ungelesen",
+    "searchPlaceholder": "Gespräche suchen...",
+    "noConversations": "Keine Gespräche gefunden",
+    "selectConversation": "Gespräch auswählen",
+    "selectConversationDesc": "Wählen Sie ein Gespräch aus der Liste, um zu chatten",
+    "typePlaceholder": "Nachricht eingeben..."
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "subtitle": "Bleiben Sie über Buchungen, Schätzungen und Nachrichten informiert",
+    "unread": "ungelesen",
+    "markAllRead": "Alle als gelesen markieren",
+    "markAsRead": "Als gelesen markieren",
+    "viewDetails": "Details anzeigen",
+    "noNotifications": "Keine Benachrichtigungen",
+    "allCaughtUp": "Sie sind auf dem neuesten Stand!",
+    "noTypeNotifications": "Keine {type} Benachrichtigungen",
+    "types": {
+      "all": "Alle",
+      "bookings": "Buchungen",
+      "estimates": "Schätzungen",
+      "messages": "Nachrichten",
+      "billing": "Abrechnung",
+      "system": "System"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Verwalten Sie Ihre Kontoeinstellungen und Präferenzen",
+    "tabs": {
+      "profile": "Profil",
+      "subscription": "Abonnement",
+      "payment": "Zahlungsmethoden",
+      "security": "Sicherheit",
+      "notifications": "Benachrichtigungen",
+      "preferences": "Präferenzen"
+    },
+    "profile": {
+      "title": "Profilinformationen",
+      "subtitle": "Aktualisieren Sie Ihre Kontoinformationen",
+      "changePhoto": "Foto ändern",
+      "photoRequirements": "JPG, PNG. Max. 2MB",
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "address": "Adresse",
+      "saveChanges": "Änderungen speichern"
+    },
+    "subscription": {
+      "title": "Abonnement",
+      "subtitle": "Verwalten Sie Ihren Aboplan und die Abrechnung",
+      "currentPlan": "Aktueller Plan",
+      "aiChecksUsed": "Verwendete KI-Analysen",
+      "status": "Status",
+      "nextBilling": "Nächste Abrechnung",
+      "memberSince": "Mitglied seit",
+      "planFeatures": "Plan-Funktionen",
+      "upgradePlan": "Plan upgraden",
+      "cancelSubscription": "Abo kündigen",
+      "billingHistory": "Abrechnungsverlauf"
+    },
+    "payment": {
+      "title": "Zahlungsmethoden",
+      "subtitle": "Verwalten Sie Ihre gespeicherten Zahlungsmethoden",
+      "default": "Standard",
+      "setDefault": "Als Standard festlegen",
+      "addNewCard": "Neue Karte hinzufügen",
+      "cardNumber": "Kartennummer",
+      "expiryDate": "Ablaufdatum",
+      "cvc": "CVC",
+      "nameOnCard": "Name auf der Karte",
+      "addCard": "Karte hinzufügen"
+    },
+    "security": {
+      "title": "Sicherheitseinstellungen",
+      "subtitle": "Verwalten Sie Ihr Passwort und Sicherheitspräferenzen",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort",
+      "confirmPassword": "Neues Passwort bestätigen",
+      "updatePassword": "Passwort aktualisieren",
+      "twoFactor": "Zwei-Faktor-Authentifizierung",
+      "twoFactorDesc": "Fügen Sie Ihrem Konto eine zusätzliche Sicherheitsebene hinzu",
+      "activeSessions": "Aktive Sitzungen",
+      "current": "Aktuell"
+    },
+    "notificationPrefs": {
+      "title": "Benachrichtigungseinstellungen",
+      "subtitle": "Wählen Sie, wie Sie Benachrichtigungen erhalten möchten",
+      "email": "E-Mail-Benachrichtigungen",
+      "emailDesc": "Benachrichtigungen per E-Mail erhalten",
+      "push": "Push-Benachrichtigungen",
+      "pushDesc": "Push-Benachrichtigungen im Browser erhalten",
+      "sms": "SMS-Benachrichtigungen",
+      "smsDesc": "SMS-Benachrichtigungen erhalten",
+      "bookingUpdates": "Buchungsaktualisierungen",
+      "bookingUpdatesDesc": "Über Buchungsänderungen informiert werden",
+      "newEstimates": "Neue Schätzungen",
+      "newEstimatesDesc": "Benachrichtigung wenn Schätzungen fertig sind",
+      "messagesNotif": "Nachrichten",
+      "messagesNotifDesc": "Benachrichtigungen für neue Nachrichten",
+      "subscriptionAlerts": "Abo-Benachrichtigungen",
+      "subscriptionAlertsDesc": "Abrechnungs- und Nutzungsbenachrichtigungen",
+      "marketing": "Marketing-E-Mails",
+      "marketingDesc": "Werbeinhalte erhalten"
+    },
+    "preferences": {
+      "title": "App-Präferenzen",
+      "subtitle": "Passen Sie Ihre Erfahrung an",
+      "language": "Sprache",
+      "theme": "Design",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "currency": "Währung",
+      "distanceUnit": "Entfernungseinheit",
+      "kilometers": "Kilometer (km)",
+      "miles": "Meilen (mi)",
+      "dateFormat": "Datumsformat",
+      "savePreferences": "Präferenzen speichern"
+    }
+  },
+  "pricing": {
+    "title": "Wählen Sie Ihren Plan",
+    "subtitle": "Nutzen Sie die volle Kraft der KI-Pool-Analyse. Wählen Sie den Plan, der zu Ihnen passt.",
+    "currentPlan": "Aktueller Plan",
+    "aiChecksUsed": "KI-Analysen diesen Monat verwendet",
+    "left": "übrig",
+    "monthly": "Monatlich",
+    "yearly": "Jährlich",
+    "savePercent": "20% sparen",
+    "mostPopular": "Beliebteste",
+    "perMonth": "/Monat",
+    "perYear": "/Jahr",
+    "aiAnalyses": "KI-Analysen",
+    "unlimited": "Unbegrenzt",
+    "upgrade": "Upgraden",
+    "downgrade": "Downgraden",
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "cancelAnytime": "Kann ich jederzeit kündigen?",
+      "cancelAnswer": "Ja, Sie können Ihr Abo jederzeit kündigen. Ihr Zugang bleibt bis zum Ende des Abrechnungszeitraums bestehen.",
+      "runOut": "Was passiert, wenn meine KI-Analysen aufgebraucht sind?",
+      "runOutAnswer": "Sie werden aufgefordert, Ihren Plan zu upgraden oder zu warten, bis Ihr monatliches Kontingent zurückgesetzt wird.",
+      "rollover": "Werden ungenutzte KI-Analysen übertragen?",
+      "rolloverAnswer": "Nein, KI-Analysen werden zu Beginn jedes Abrechnungszyklus zurückgesetzt.",
+      "changePlan": "Wie ändere ich meinen Plan?",
+      "changePlanAnswer": "Sie können Ihren Plan jederzeit auf dieser Seite oder in Ihren Kontoeinstellungen up- oder downgraden."
+    },
+    "customPlan": "Brauchen Sie einen individuellen Plan für Ihr Unternehmen?",
+    "contactSales": "Kontaktieren Sie unser Vertriebsteam"
+  },
+  "support": {
+    "title": "Wie können wir Ihnen helfen?",
+    "subtitle": "Durchsuchen Sie unsere FAQ oder kontaktieren Sie den Support",
+    "searchPlaceholder": "Hilfe suchen...",
+    "faq": "Häufig gestellte Fragen",
+    "articlesFound": "Artikel gefunden",
+    "categories": {
+      "all": "Alle Themen",
+      "general": "Allgemein",
+      "pricing": "Preise",
+      "booking": "Buchung",
+      "aiestimation": "KI-Schätzung"
+    },
+    "contact": {
+      "emailSupport": "E-Mail-Support",
+      "emailDesc": "Hilfe per E-Mail erhalten",
+      "phoneSupport": "Telefon-Support",
+      "phoneDesc": "Mit unserem Team sprechen",
+      "liveChat": "Live-Chat",
+      "liveChatDesc": "Live mit uns chatten",
+      "startChat": "Chat starten"
+    },
+    "form": {
+      "title": "Noch Hilfe nötig?",
+      "subtitle": "Senden Sie uns eine Nachricht und wir antworten bald",
+      "namePlaceholder": "Ihr Name",
+      "emailPlaceholder": "ihre@email.de",
+      "subjectPlaceholder": "Wie können wir helfen?",
+      "messagePlaceholder": "Erzählen Sie uns mehr über Ihr Problem..."
+    },
+    "hours": {
+      "title": "Support-Zeiten",
+      "weekdays": "Montag - Freitag: 8:00 - 20:00 Uhr",
+      "weekends": "Samstag - Sonntag: 10:00 - 18:00 Uhr"
+    },
+    "contactUs": "Kontaktieren Sie uns",
+    "name": "Name",
+    "email": "E-Mail",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "sendMessage": "Nachricht senden"
+  },
+  "auth": {
+    "login": {
+      "title": "Anmelden",
+      "subtitle": "Willkommen zurück! Bitte geben Sie Ihre Daten ein.",
+      "welcomeBack": "Willkommen zurück!",
+      "welcomeDesc": "Melden Sie sich an, um Ihre Pool-Services und Buchungen zu verwalten",
+      "enterEmail": "E-Mail eingeben",
+      "enterPassword": "Passwort eingeben",
+      "rememberMe": "Angemeldet bleiben",
+      "signIn": "Anmelden",
+      "or": "oder",
+      "noAccount": "Noch kein Konto?",
+      "signUpFree": "Kostenlos registrieren",
+      "trustedBy": "Vertraut von über 10.000 Pool-Besitzern",
+      "features": {
+        "aiEstimates": "KI-Schätzungen",
+        "verifiedProviders": "Verifizierte Anbieter",
+        "easyBooking": "Einfache Buchung"
+      }
+    },
+    "signup": {
+      "title": "Konto erstellen",
+      "subtitle": "Registrieren Sie sich, um mit PoolMatch zu starten",
+      "joinTitle": "PoolMatch beitreten",
+      "joinDesc": "Erstellen Sie Ihr Konto und verbinden Sie sich mit verifizierten Fachleuten",
+      "fullName": "Vollständiger Name",
+      "enterFullName": "Geben Sie Ihren vollständigen Namen ein",
+      "email": "E-Mail",
+      "enterEmail": "E-Mail eingeben",
+      "password": "Passwort",
+      "createPassword": "Passwort erstellen",
+      "confirmPassword": "Passwort bestätigen",
+      "confirmPasswordPlaceholder": "Passwort bestätigen",
+      "createAccount": "Konto erstellen",
+      "or": "oder",
+      "hasAccount": "Bereits ein Konto?",
+      "signIn": "Anmelden",
+      "agreeToTerms": "Ich stimme den",
+      "termsOfService": "Nutzungsbedingungen",
+      "and": "und",
+      "privacyPolicy": "Datenschutzrichtlinie zu",
+      "passwordStrength": {
+        "weak": "Schwach",
+        "medium": "Mittel",
+        "strong": "Stark"
+      },
+      "benefits": {
+        "providers": "Zugang zu über 500 verifizierten Anbietern",
+        "aiEstimates": "Sofortige KI-Schätzungen",
+        "booking": "Services in Minuten buchen"
+      },
+      "stats": {
+        "users": "Nutzer",
+        "providers": "Anbieter",
+        "satisfaction": "Zufriedenheit"
+      }
+    },
+    "forgotPassword": {
+      "title": "Passwort vergessen?",
+      "subtitle": "Keine Sorge, wir senden Ihnen eine Anleitung",
+      "email": "E-Mail",
+      "enterEmail": "E-Mail eingeben",
+      "resetPassword": "Passwort zurücksetzen",
+      "backToLogin": "Zurück zur Anmeldung",
+      "checkEmail": "Überprüfen Sie Ihre E-Mail",
+      "emailSent": "Wir haben einen Link zum Zurücksetzen an Ihre E-Mail gesendet",
+      "resendEmail": "E-Mail erneut senden",
+      "checkSpam": "E-Mail nicht erhalten? Überprüfen Sie Ihren Spam-Ordner"
+    },
+    "resetPassword": {
+      "title": "Neues Passwort festlegen",
+      "subtitle": "Ihr neues Passwort muss sich von den vorherigen unterscheiden",
+      "newPassword": "Neues Passwort",
+      "enterNewPassword": "Neues Passwort eingeben",
+      "confirmPassword": "Passwort bestätigen",
+      "confirmNewPassword": "Neues Passwort bestätigen",
+      "resetPassword": "Passwort zurücksetzen",
+      "passwordReset": "Passwort zurückgesetzt!",
+      "passwordResetDesc": "Ihr Passwort wurde erfolgreich zurückgesetzt",
+      "continueToLogin": "Weiter zur Anmeldung",
+      "requirements": {
+        "title": "Das Passwort muss enthalten:",
+        "minLength": "Mindestens 8 Zeichen",
+        "uppercase": "Einen Großbuchstaben",
+        "lowercase": "Einen Kleinbuchstaben",
+        "number": "Eine Zahl"
+      }
+    },
+    "validation": {
+      "emailRequired": "E-Mail ist erforderlich",
+      "emailInvalid": "Ungültige E-Mail-Adresse",
+      "passwordRequired": "Passwort ist erforderlich",
+      "passwordMinLength": "Passwort muss mindestens 6 Zeichen haben",
+      "passwordMinLength8": "Passwort muss mindestens 8 Zeichen haben",
+      "nameRequired": "Name ist erforderlich",
+      "nameMinLength": "Name muss mindestens 2 Zeichen haben",
+      "confirmPasswordRequired": "Bitte bestätigen Sie Ihr Passwort",
+      "passwordsNotMatch": "Passwörter stimmen nicht überein",
+      "agreeToTermsRequired": "Sie müssen den Bedingungen zustimmen",
+      "forgotPassword": "Passwort vergessen?"
+    }
+  },
+  "errors": {
+    "somethingWrong": "Etwas ist schiefgelaufen",
+    "tryAgain": "Bitte versuchen Sie es erneut",
+    "notFound": "Nicht gefunden",
+    "unauthorized": "Nicht autorisiert",
+    "networkError": "Netzwerkfehler"
+  }
+}

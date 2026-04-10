@@ -1,0 +1,588 @@
+{
+  "common": {
+    "appName": "PoolMatch",
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "continue": "Continuar",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "all": "Todo",
+    "viewAll": "Ver todo",
+    "learnMore": "Más información",
+    "getStarted": "Comenzar",
+    "seeMore": "Ver más",
+    "close": "Cerrar",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "currencySymbol": "€",
+    "currency": "EUR"
+  },
+  "nav": {
+    "dashboard": "Panel de control",
+    "aiEstimation": "Estimación IA",
+    "myEstimates": "Mis estimaciones",
+    "myBookings": "Mis reservas",
+    "findProviders": "Buscar proveedores",
+    "marketplace": "Mercado",
+    "messages": "Mensajes",
+    "settings": "Configuración",
+    "support": "Soporte",
+    "pricing": "Precios",
+    "notifications": "Notificaciones",
+    "profile": "Perfil",
+    "logout": "Cerrar sesión"
+  },
+  "dashboard": {
+    "title": "Panel de control",
+    "welcome": "Bienvenido de nuevo",
+    "subtitle": "Esto es lo que está pasando con tus servicios de piscina",
+    "stats": {
+      "totalEstimates": "Total de estimaciones",
+      "activeBookings": "Reservas activas",
+      "completedServices": "Servicios completados",
+      "savedAmount": "Cantidad ahorrada"
+    },
+    "quickActions": {
+      "title": "Acciones rápidas",
+      "maintenanceEstimate": "Estimación de mantenimiento",
+      "maintenanceDesc": "Análisis de salud de piscina con IA",
+      "constructionQuote": "Presupuesto de construcción",
+      "constructionDesc": "Planifica tu piscina ideal"
+    },
+    "recentBookings": "Reservas recientes",
+    "recentEstimates": "Estimaciones recientes",
+    "noBookings": "Sin reservas aún",
+    "noEstimates": "Sin estimaciones aún",
+    "findProvider": "Buscar un proveedor",
+    "findProviderDesc": "Explora profesionales verificados"
+  },
+  "aiEstimation": {
+    "title": "Estimación IA",
+    "subtitle": "Obtén estimaciones instantáneas y precisas con IA",
+    "whatsIncluded": "Qué incluye",
+    "howItWorks": {
+      "title": "Cómo funciona nuestra IA",
+      "description": "Nuestra IA avanzada analiza las fotos y especificaciones de tu piscina para proporcionar estimaciones de costos precisas. Utilizamos aprendizaje automático entrenado en miles de proyectos de mantenimiento y construcción de piscinas para darte precios y recomendaciones confiables."
+    },
+    "cards": {
+      "maintenance": {
+        "title": "Mantenimiento de piscina",
+        "description": "Obtén un análisis IA de la salud de tu piscina con carga de fotos",
+        "features": {
+          "photoAnalysis": "Análisis de fotos",
+          "healthScore": "Puntuación de salud",
+          "recommendations": "Recomendaciones de productos",
+          "costEstimate": "Estimación de costos"
+        }
+      },
+      "construction": {
+        "title": "Construcción de piscina",
+        "description": "Obtén un presupuesto detallado para construir una nueva piscina",
+        "features": {
+          "designOptions": "Opciones de diseño",
+          "sizeCalculator": "Calculadora de tamaño",
+          "equipment": "Selección de equipos",
+          "costBreakdown": "Desglose completo de costos"
+        }
+      },
+      "equipment": {
+        "title": "Cotización de Equipos",
+        "description": "Compara precios de equipos de piscina de múltiples proveedores",
+        "features": {
+          "categoryBrowse": "Explorar por categoría",
+          "priceComparison": "Comparación de precios",
+          "providerMatching": "Coincidencia con proveedores",
+          "recommendations": "Recomendaciones inteligentes"
+        }
+      }
+    },
+    "maintenance": {
+      "title": "Estimación de mantenimiento",
+      "description": "Sube fotos de tu piscina para un análisis instantáneo",
+      "uploadTitle": "Subir fotos de la piscina",
+      "uploadDesc": "Arrastra y suelta o haz clic para subir imágenes",
+      "analyzing": "Analizando tu piscina...",
+      "results": "Resultados del análisis",
+      "healthScore": "Puntuación de salud",
+      "issuesFound": "Problemas encontrados",
+      "recommendations": "Recomendaciones",
+      "estimatedCost": "Costo estimado",
+      "downloadPdf": "Descargar PDF",
+      "findProviders": "Buscar proveedores",
+      "saveEstimate": "Guardar estimación",
+      "aiDetectedIssues": "Problemas detectados por IA",
+      "analyzingPhotos": "Analizando sus fotos...",
+      "dimensionUnit": "Unidad",
+      "meters": "Metros",
+      "feet": "Pies",
+      "findMaintenanceProviders": "Buscar proveedores de mantenimiento"
+    },
+    "construction": {
+      "title": "Presupuesto de construcción",
+      "description": "Obtén un presupuesto para construir tu piscina ideal",
+      "poolType": "Tipo de piscina",
+      "poolSize": "Tamaño de la piscina",
+      "length": "Largo (cm)",
+      "width": "Ancho (cm)",
+      "depth": "Profundidad (cm)",
+      "features": "Características y equipamiento",
+      "yourQuote": "Tu presupuesto",
+      "totalEstimate": "Estimación total",
+      "findBuilders": "Buscar constructores",
+      "saveQuote": "Guardar presupuesto"
+    }
+  },
+  "providers": {
+    "title": "Buscar proveedores",
+    "subtitle": "Explora profesionales verificados en tu área",
+    "searchPlaceholder": "Buscar proveedores...",
+    "locationPlaceholder": "Ubicación...",
+    "filters": {
+      "show": "Mostrar filtros",
+      "hide": "Ocultar filtros",
+      "roleType": "Tipo de rol",
+      "allRoles": "Todos los roles",
+      "minRating": "Calificación mínima",
+      "anyRating": "Cualquier calificación",
+      "maxDistance": "Distancia máx"
+    },
+    "tabs": {
+      "overview": "Resumen",
+      "services": "Servicios",
+      "projects": "Proyectos",
+      "reviews": "Reseñas"
+    },
+    "found": "Encontrados",
+    "providers": "proveedores",
+    "verified": "Verificado",
+    "licensed": "Licenciado",
+    "insured": "Asegurado",
+    "featured": "Destacado",
+    "starting": "desde",
+    "bookService": "Reservar servicio",
+    "message": "Mensaje",
+    "call": "Llamar",
+    "responseTime": "Tiempo de respuesta",
+    "completionRate": "Tasa de finalización",
+    "experience": "Experiencia",
+    "availability": "Disponibilidad",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "reviews": "Reseñas",
+    "duration": "Duración",
+    "bookNow": "Reservar ahora",
+    "noProviders": "No se encontraron proveedores",
+    "notFound": "Proveedor no encontrado",
+    "backToProviders": "Volver a proveedores",
+    "adjustFilters": "Intenta ajustar tus filtros o criterios de búsqueda",
+    "resetFilters": "Restablecer filtros",
+    "shopEquipmentTitle": "Equipos y Químicos",
+    "shopEquipmentDesc": "Explora equipos, químicos y accesorios para piscinas de las mejores marcas",
+    "browseMarketplace": "Explorar tienda"
+  },
+  "bookings": {
+    "title": "Mis reservas",
+    "subtitle": "Gestiona tus reservas de servicios",
+    "tabs": {
+      "upcoming": "Próximas",
+      "completed": "Completadas",
+      "cancelled": "Canceladas"
+    },
+    "status": {
+      "confirmed": "Confirmada",
+      "pending": "Pendiente",
+      "completed": "Completada",
+      "cancelled": "Cancelada"
+    },
+    "notes": "Notas",
+    "viewProvider": "Ver proveedor",
+    "cancel": "Cancelar",
+    "findProviders": "Buscar proveedores",
+    "noBookings": "No se encontraron reservas",
+    "empty": {
+      "upcoming": {
+        "title": "Sin reservas próximas",
+        "description": "No tienes ninguna reserva de servicio próxima"
+      },
+      "completed": {
+        "title": "Sin reservas completadas",
+        "description": "Aún no has completado ninguna reserva"
+      },
+      "cancelled": {
+        "title": "Sin reservas canceladas",
+        "description": "No tienes ninguna reserva cancelada"
+      }
+    },
+    "bookingConfirm": {
+      "title": "Reservar servicio",
+      "step1": "Seleccionar servicio",
+      "step2": "Elegir fecha y hora",
+      "step3": "Método de pago",
+      "step4": "Confirmar",
+      "selectService": "Selecciona un servicio",
+      "chooseDateTime": "Elige fecha y hora",
+      "date": "Fecha",
+      "availableSlots": "Horarios disponibles",
+      "additionalNotes": "Notas adicionales",
+      "notesPlaceholder": "Instrucciones o requisitos especiales...",
+      "paymentMethod": "Método de pago",
+      "savedPaymentMethods": "Métodos de pago guardados",
+      "addPaymentMethod": "Agregar método de pago",
+      "orderSummary": "Resumen del pedido",
+      "serviceFee": "Tarifa de servicio",
+      "total": "Total",
+      "securePayment": "Pago seguro",
+      "securePaymentDesc": "Tu información de pago está cifrada y segura.",
+      "confirmBooking": "Confirma tu reserva",
+      "reviewDetails": "Revisa los detalles antes de confirmar",
+      "confirmAndPay": "Confirmar y pagar",
+      "bookingConfirmed": "¡Reserva confirmada!",
+      "bookingConfirmedDesc": "Tu reserva ha sido confirmada.",
+      "viewBookings": "Ver mis reservas",
+      "messageProvider": "Enviar mensaje al proveedor",
+      "backToDashboard": "Volver al panel"
+    }
+  },
+  "estimates": {
+    "title": "Mis estimaciones",
+    "subtitle": "Ver y gestionar tus estimaciones guardadas",
+    "tabs": {
+      "all": "Todas",
+      "maintenance": "Mantenimiento",
+      "construction": "Construcción"
+    },
+    "newEstimate": "Nueva estimación",
+    "filters": "Filtros",
+    "repair": "Reparación",
+    "allStatus": "Todos los estados",
+    "status": {
+      "pending": "Pendiente",
+      "accepted": "Aceptada",
+      "rejected": "Rechazada"
+    },
+    "estimatesFound": "estimaciones encontradas",
+    "healthScore": "Puntuación de salud",
+    "issues": "Problemas",
+    "more": "más",
+    "costBreakdown": "Desglose de costos",
+    "products": "Productos",
+    "moreItems": "más artículos",
+    "findProviders": "Buscar proveedores",
+    "noEstimates": "No se encontraron estimaciones",
+    "getStarted": "Comienza creando tu primera estimación con IA",
+    "createEstimate": "Crear estimación",
+    "viewDetails": "Ver detalles",
+    "downloadPdf": "Descargar PDF"
+  },
+  "messages": {
+    "title": "Mensajes",
+    "subtitle": "Chatea con tus proveedores de servicios",
+    "unread": "no leídos",
+    "searchPlaceholder": "Buscar conversaciones...",
+    "noConversations": "No se encontraron conversaciones",
+    "selectConversation": "Selecciona una conversación",
+    "selectConversationDesc": "Elige una conversación de la lista para comenzar a chatear",
+    "typePlaceholder": "Escribe un mensaje..."
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "subtitle": "Mantente al día con tus reservas, estimaciones y mensajes",
+    "unread": "no leídas",
+    "markAllRead": "Marcar todo como leído",
+    "markAsRead": "Marcar como leído",
+    "viewDetails": "Ver detalles",
+    "noNotifications": "Sin notificaciones",
+    "allCaughtUp": "¡Estás al día!",
+    "noTypeNotifications": "Sin notificaciones de {type}",
+    "types": {
+      "all": "Todas",
+      "bookings": "Reservas",
+      "estimates": "Estimaciones",
+      "messages": "Mensajes",
+      "billing": "Facturación",
+      "system": "Sistema"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona la configuración de tu cuenta y preferencias",
+    "tabs": {
+      "profile": "Perfil",
+      "subscription": "Suscripción",
+      "payment": "Métodos de pago",
+      "security": "Seguridad",
+      "notifications": "Notificaciones",
+      "preferences": "Preferencias"
+    },
+    "profile": {
+      "title": "Información del perfil",
+      "subtitle": "Actualiza la información de tu cuenta",
+      "changePhoto": "Cambiar foto",
+      "photoRequirements": "JPG, PNG. Tamaño máx 2MB",
+      "fullName": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "address": "Dirección",
+      "saveChanges": "Guardar cambios"
+    },
+    "subscription": {
+      "title": "Suscripción",
+      "subtitle": "Gestiona tu plan de suscripción y facturación",
+      "currentPlan": "Plan actual",
+      "aiChecksUsed": "Análisis IA usados",
+      "status": "Estado",
+      "nextBilling": "Próxima facturación",
+      "memberSince": "Miembro desde",
+      "planFeatures": "Características del plan",
+      "upgradePlan": "Mejorar plan",
+      "cancelSubscription": "Cancelar suscripción",
+      "billingHistory": "Historial de facturación"
+    },
+    "payment": {
+      "title": "Métodos de pago",
+      "subtitle": "Gestiona tus métodos de pago guardados",
+      "default": "Predeterminado",
+      "setDefault": "Establecer como predeterminado",
+      "addNewCard": "Agregar nueva tarjeta",
+      "cardNumber": "Número de tarjeta",
+      "expiryDate": "Fecha de vencimiento",
+      "cvc": "CVC",
+      "nameOnCard": "Nombre en la tarjeta",
+      "addCard": "Agregar tarjeta"
+    },
+    "security": {
+      "title": "Configuración de seguridad",
+      "subtitle": "Gestiona tu contraseña y preferencias de seguridad",
+      "currentPassword": "Contraseña actual",
+      "newPassword": "Nueva contraseña",
+      "confirmPassword": "Confirmar nueva contraseña",
+      "updatePassword": "Actualizar contraseña",
+      "twoFactor": "Autenticación de dos factores",
+      "twoFactorDesc": "Añade una capa extra de seguridad a tu cuenta",
+      "activeSessions": "Sesiones activas",
+      "current": "Actual"
+    },
+    "notificationPrefs": {
+      "title": "Preferencias de notificación",
+      "subtitle": "Elige cómo quieres recibir notificaciones",
+      "email": "Notificaciones por correo",
+      "emailDesc": "Recibe notificaciones por correo electrónico",
+      "push": "Notificaciones push",
+      "pushDesc": "Recibe notificaciones push en el navegador",
+      "sms": "Notificaciones SMS",
+      "smsDesc": "Recibe alertas por mensaje de texto",
+      "bookingUpdates": "Actualizaciones de reservas",
+      "bookingUpdatesDesc": "Recibe notificaciones sobre cambios en reservas",
+      "newEstimates": "Nuevas estimaciones",
+      "newEstimatesDesc": "Alertas cuando las estimaciones estén listas",
+      "messagesNotif": "Mensajes",
+      "messagesNotifDesc": "Notificaciones de nuevos mensajes",
+      "subscriptionAlerts": "Alertas de suscripción",
+      "subscriptionAlertsDesc": "Notificaciones de facturación y uso",
+      "marketing": "Correos de marketing",
+      "marketingDesc": "Recibe contenido promocional"
+    },
+    "preferences": {
+      "title": "Preferencias de la aplicación",
+      "subtitle": "Personaliza tu experiencia",
+      "language": "Idioma",
+      "theme": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "currency": "Moneda",
+      "distanceUnit": "Unidad de distancia",
+      "kilometers": "Kilómetros (km)",
+      "miles": "Millas (mi)",
+      "dateFormat": "Formato de fecha",
+      "savePreferences": "Guardar preferencias"
+    }
+  },
+  "pricing": {
+    "title": "Elige tu plan",
+    "subtitle": "Desbloquea todo el poder del análisis de piscinas con IA. Elige el plan que se adapte a tus necesidades.",
+    "currentPlan": "Plan actual",
+    "aiChecksUsed": "análisis IA usados este mes",
+    "left": "restantes",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "savePercent": "Ahorra 20%",
+    "mostPopular": "Más popular",
+    "perMonth": "/mes",
+    "perYear": "/año",
+    "aiAnalyses": "análisis IA",
+    "unlimited": "Ilimitado",
+    "upgrade": "Mejorar",
+    "downgrade": "Reducir",
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "cancelAnytime": "¿Puedo cancelar en cualquier momento?",
+      "cancelAnswer": "Sí, puedes cancelar tu suscripción en cualquier momento. Tu acceso continúa hasta el final de tu período de facturación.",
+      "runOut": "¿Qué pasa cuando se me acaban los análisis IA?",
+      "runOutAnswer": "Se te pedirá que mejores tu plan o esperes hasta que se reinicie tu asignación mensual.",
+      "rollover": "¿Los análisis IA no usados se acumulan?",
+      "rolloverAnswer": "No, los análisis IA se reinician al comienzo de cada ciclo de facturación.",
+      "changePlan": "¿Cómo cambio mi plan?",
+      "changePlanAnswer": "Puedes mejorar o reducir tu plan en cualquier momento desde esta página o la configuración de tu cuenta."
+    },
+    "customPlan": "¿Necesitas un plan personalizado para tu empresa?",
+    "contactSales": "Contacta con nuestro equipo de ventas"
+  },
+  "support": {
+    "title": "¿Cómo podemos ayudarte?",
+    "subtitle": "Busca en nuestra FAQ o contacta soporte",
+    "searchPlaceholder": "Buscar ayuda...",
+    "faq": "Preguntas frecuentes",
+    "articlesFound": "artículos encontrados",
+    "categories": {
+      "all": "Todos los temas",
+      "general": "General",
+      "pricing": "Precios",
+      "booking": "Reservas",
+      "aiestimation": "Estimación IA"
+    },
+    "contact": {
+      "emailSupport": "Soporte por correo",
+      "emailDesc": "Obtén ayuda por correo",
+      "phoneSupport": "Soporte telefónico",
+      "phoneDesc": "Habla con nuestro equipo",
+      "liveChat": "Chat en vivo",
+      "liveChatDesc": "Chatea con nosotros en vivo",
+      "startChat": "Iniciar chat"
+    },
+    "form": {
+      "title": "¿Aún necesitas ayuda?",
+      "subtitle": "Envíanos un mensaje y te responderemos pronto",
+      "namePlaceholder": "Tu nombre",
+      "emailPlaceholder": "tu@correo.com",
+      "subjectPlaceholder": "¿Cómo podemos ayudarte?",
+      "messagePlaceholder": "Cuéntanos más sobre tu problema..."
+    },
+    "hours": {
+      "title": "Horario de soporte",
+      "weekdays": "Lunes - Viernes: 8:00 AM - 8:00 PM",
+      "weekends": "Sábado - Domingo: 10:00 AM - 6:00 PM"
+    },
+    "contactUs": "Contáctanos",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "sendMessage": "Enviar mensaje"
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar sesión",
+      "subtitle": "¡Bienvenido de nuevo! Ingresa tus datos.",
+      "welcomeBack": "¡Bienvenido de nuevo!",
+      "welcomeDesc": "Inicia sesión para gestionar tus servicios y reservas de piscina",
+      "enterEmail": "Ingresa tu correo",
+      "enterPassword": "Ingresa tu contraseña",
+      "rememberMe": "Recordarme",
+      "signIn": "Iniciar sesión",
+      "or": "o",
+      "noAccount": "¿No tienes cuenta?",
+      "signUpFree": "Regístrate gratis",
+      "trustedBy": "Confiado por más de 10,000 propietarios de piscinas",
+      "features": {
+        "aiEstimates": "Estimaciones IA",
+        "verifiedProviders": "Proveedores verificados",
+        "easyBooking": "Reserva fácil"
+      }
+    },
+    "signup": {
+      "title": "Crear cuenta",
+      "subtitle": "Regístrate para comenzar con PoolMatch",
+      "joinTitle": "Únete a PoolMatch",
+      "joinDesc": "Crea tu cuenta y conéctate con profesionales verificados",
+      "fullName": "Nombre completo",
+      "enterFullName": "Ingresa tu nombre completo",
+      "email": "Correo electrónico",
+      "enterEmail": "Ingresa tu correo",
+      "password": "Contraseña",
+      "createPassword": "Crea una contraseña",
+      "confirmPassword": "Confirmar contraseña",
+      "confirmPasswordPlaceholder": "Confirma tu contraseña",
+      "createAccount": "Crear cuenta",
+      "or": "o",
+      "hasAccount": "¿Ya tienes cuenta?",
+      "signIn": "Iniciar sesión",
+      "agreeToTerms": "Acepto los",
+      "termsOfService": "Términos de servicio",
+      "and": "y",
+      "privacyPolicy": "Política de privacidad",
+      "passwordStrength": {
+        "weak": "Débil",
+        "medium": "Media",
+        "strong": "Fuerte"
+      },
+      "benefits": {
+        "providers": "Acceso a más de 500 proveedores verificados",
+        "aiEstimates": "Estimaciones instantáneas con IA",
+        "booking": "Reserva servicios en minutos"
+      },
+      "stats": {
+        "users": "Usuarios",
+        "providers": "Proveedores",
+        "satisfaction": "Satisfacción"
+      }
+    },
+    "forgotPassword": {
+      "title": "¿Olvidaste tu contraseña?",
+      "subtitle": "No te preocupes, te enviaremos instrucciones",
+      "email": "Correo electrónico",
+      "enterEmail": "Ingresa tu correo",
+      "resetPassword": "Restablecer contraseña",
+      "backToLogin": "Volver al inicio de sesión",
+      "checkEmail": "Revisa tu correo",
+      "emailSent": "Enviamos un enlace de restablecimiento a tu correo",
+      "resendEmail": "Reenviar correo",
+      "checkSpam": "¿No recibiste el correo? Revisa tu carpeta de spam"
+    },
+    "resetPassword": {
+      "title": "Establecer nueva contraseña",
+      "subtitle": "Tu nueva contraseña debe ser diferente a las anteriores",
+      "newPassword": "Nueva contraseña",
+      "enterNewPassword": "Ingresa la nueva contraseña",
+      "confirmPassword": "Confirmar contraseña",
+      "confirmNewPassword": "Confirma la nueva contraseña",
+      "resetPassword": "Restablecer contraseña",
+      "passwordReset": "¡Contraseña restablecida!",
+      "passwordResetDesc": "Tu contraseña ha sido restablecida exitosamente",
+      "continueToLogin": "Continuar al inicio de sesión",
+      "requirements": {
+        "title": "La contraseña debe contener:",
+        "minLength": "Al menos 8 caracteres",
+        "uppercase": "Una letra mayúscula",
+        "lowercase": "Una letra minúscula",
+        "number": "Un número"
+      }
+    },
+    "validation": {
+      "emailRequired": "El correo es requerido",
+      "emailInvalid": "Dirección de correo inválida",
+      "passwordRequired": "La contraseña es requerida",
+      "passwordMinLength": "La contraseña debe tener al menos 6 caracteres",
+      "passwordMinLength8": "La contraseña debe tener al menos 8 caracteres",
+      "nameRequired": "El nombre es requerido",
+      "nameMinLength": "El nombre debe tener al menos 2 caracteres",
+      "confirmPasswordRequired": "Por favor confirma tu contraseña",
+      "passwordsNotMatch": "Las contraseñas no coinciden",
+      "agreeToTermsRequired": "Debes aceptar los términos",
+      "forgotPassword": "¿Olvidaste tu contraseña?"
+    }
+  },
+  "errors": {
+    "somethingWrong": "Algo salió mal",
+    "tryAgain": "Por favor, inténtalo de nuevo",
+    "notFound": "No encontrado",
+    "unauthorized": "No autorizado",
+    "networkError": "Error de red"
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "common": {
+    "appName": "بول ماتش",
+    "loading": "جاري التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "next": "التالي",
+    "continue": "متابعة",
+    "submit": "إرسال",
+    "search": "بحث",
+    "filter": "تصفية",
+    "all": "الكل",
+    "viewAll": "عرض الكل",
+    "learnMore": "اعرف المزيد",
+    "getStarted": "ابدأ الآن",
+    "seeMore": "المزيد",
+    "close": "إغلاق",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "currencySymbol": "€",
+    "currency": "EUR"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "aiEstimation": "تقدير الذكاء الاصطناعي",
+    "myEstimates": "تقديراتي",
+    "myBookings": "حجوزاتي",
+    "findProviders": "البحث عن مزودين",
+    "marketplace": "السوق",
+    "messages": "الرسائل",
+    "settings": "الإعدادات",
+    "support": "الدعم",
+    "pricing": "الأسعار",
+    "notifications": "الإشعارات",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج"
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome": "مرحباً بعودتك",
+    "subtitle": "إليك ما يحدث مع خدمات المسبح الخاصة بك",
+    "stats": {
+      "totalEstimates": "إجمالي التقديرات",
+      "activeBookings": "الحجوزات النشطة",
+      "completedServices": "الخدمات المكتملة",
+      "savedAmount": "المبلغ الموفر"
+    },
+    "quickActions": {
+      "title": "إجراءات سريعة",
+      "maintenanceEstimate": "تقدير الصيانة",
+      "maintenanceDesc": "تحليل صحة المسبح بالذكاء الاصطناعي",
+      "constructionQuote": "عرض أسعار البناء",
+      "constructionDesc": "خطط لمسبح أحلامك"
+    },
+    "recentBookings": "الحجوزات الأخيرة",
+    "recentEstimates": "التقديرات الأخيرة",
+    "noBookings": "لا توجد حجوزات بعد",
+    "noEstimates": "لا توجد تقديرات بعد",
+    "findProvider": "البحث عن مزود",
+    "findProviderDesc": "تصفح المحترفين المعتمدين"
+  },
+  "aiEstimation": {
+    "title": "تقدير الذكاء الاصطناعي",
+    "subtitle": "احصل على تقديرات فورية ودقيقة بالذكاء الاصطناعي",
+    "whatsIncluded": "ما يتضمنه",
+    "howItWorks": {
+      "title": "كيف يعمل الذكاء الاصطناعي لدينا",
+      "description": "يقوم الذكاء الاصطناعي المتقدم لدينا بتحليل صور ومواصفات المسبح الخاص بك لتقديم تقديرات تكلفة دقيقة. نستخدم التعلم الآلي المدرب على آلاف مشاريع صيانة وبناء المسابح لنقدم لك أسعاراً وتوصيات موثوقة."
+    },
+    "cards": {
+      "maintenance": {
+        "title": "صيانة المسبح",
+        "description": "احصل على تحليل بالذكاء الاصطناعي لصحة مسبحك مع تحميل الصور",
+        "features": {
+          "photoAnalysis": "تحليل الصور",
+          "healthScore": "درجة الصحة",
+          "recommendations": "توصيات المنتجات",
+          "costEstimate": "تقدير التكلفة"
+        }
+      },
+      "construction": {
+        "title": "بناء المسبح",
+        "description": "احصل على عرض أسعار مفصل لبناء مسبح جديد",
+        "features": {
+          "designOptions": "خيارات التصميم",
+          "sizeCalculator": "حاسبة الحجم",
+          "equipment": "اختيار المعدات",
+          "costBreakdown": "تفصيل كامل للتكاليف"
+        }
+      },
+      "equipment": {
+        "title": "عرض أسعار المعدات",
+        "description": "قارن أسعار معدات المسبح من عدة موردين",
+        "features": {
+          "categoryBrowse": "تصفح حسب الفئة",
+          "priceComparison": "مقارنة الأسعار",
+          "providerMatching": "مطابقة المزودين",
+          "recommendations": "توصيات ذكية"
+        }
+      }
+    },
+    "maintenance": {
+      "title": "تقدير الصيانة",
+      "description": "ارفع صور مسبحك للحصول على تحليل فوري",
+      "uploadTitle": "رفع صور المسبح",
+      "uploadDesc": "اسحب وأفلت أو انقر لرفع الصور",
+      "analyzing": "جاري تحليل مسبحك...",
+      "results": "نتائج التحليل",
+      "healthScore": "درجة الصحة",
+      "issuesFound": "المشاكل المكتشفة",
+      "recommendations": "التوصيات",
+      "estimatedCost": "التكلفة المقدرة",
+      "downloadPdf": "تحميل PDF",
+      "findProviders": "البحث عن مزودين",
+      "saveEstimate": "حفظ التقدير",
+      "aiDetectedIssues": "المشاكل المكتشفة بالذكاء الاصطناعي",
+      "analyzingPhotos": "جاري تحليل صورك...",
+      "dimensionUnit": "الوحدة",
+      "meters": "أمتار",
+      "feet": "أقدام",
+      "findMaintenanceProviders": "البحث عن مزودي الصيانة"
+    },
+    "construction": {
+      "title": "عرض أسعار البناء",
+      "description": "احصل على عرض سعر لبناء مسبح أحلامك",
+      "poolType": "نوع المسبح",
+      "poolSize": "حجم المسبح",
+      "length": "الطول (سم)",
+      "width": "العرض (سم)",
+      "depth": "العمق (سم)",
+      "features": "المميزات والمعدات",
+      "yourQuote": "عرض السعر الخاص بك",
+      "totalEstimate": "التقدير الإجمالي",
+      "findBuilders": "البحث عن بناة",
+      "saveQuote": "حفظ عرض السعر"
+    }
+  },
+  "providers": {
+    "title": "البحث عن مزودين",
+    "subtitle": "تصفح المحترفين المعتمدين في منطقتك",
+    "searchPlaceholder": "البحث عن مزودين...",
+    "locationPlaceholder": "الموقع...",
+    "filters": {
+      "show": "إظهار الفلاتر",
+      "hide": "إخفاء الفلاتر",
+      "roleType": "نوع الدور",
+      "allRoles": "جميع الأدوار",
+      "minRating": "الحد الأدنى للتقييم",
+      "anyRating": "أي تقييم",
+      "maxDistance": "أقصى مسافة"
+    },
+    "found": "تم العثور على",
+    "providers": "مزودين",
+    "verified": "موثق",
+    "licensed": "مرخص",
+    "insured": "مؤمن",
+    "featured": "مميز",
+    "starting": "يبدأ من",
+    "bookService": "حجز الخدمة",
+    "message": "رسالة",
+    "call": "اتصال",
+    "responseTime": "وقت الاستجابة",
+    "completionRate": "معدل الإنجاز",
+    "experience": "الخبرة",
+    "availability": "التوفر",
+    "about": "حول",
+    "services": "الخدمات",
+    "projects": "المشاريع",
+    "reviews": "التقييمات",
+    "bookNow": "احجز الآن",
+    "noProviders": "لم يتم العثور على مزودين",
+    "adjustFilters": "حاول تعديل الفلاتر أو معايير البحث",
+    "resetFilters": "إعادة تعيين الفلاتر",
+    "shopEquipmentTitle": "معدات ومواد كيميائية",
+    "shopEquipmentDesc": "تصفح معدات المسبح والمواد الكيميائية والإكسسوارات من أفضل العلامات التجارية",
+    "browseMarketplace": "تصفح السوق",
+    "tabs": {
+      "overview": "نظرة عامة",
+      "services": "الخدمات",
+      "projects": "المشاريع",
+      "reviews": "التقييمات"
+    },
+    "duration": "المدة",
+    "notFound": "مزود غير موجود",
+    "backToProviders": "العودة إلى المزودين"
+  },
+  "bookings": {
+    "title": "حجوزاتي",
+    "subtitle": "إدارة حجوزات خدماتك",
+    "tabs": {
+      "upcoming": "القادمة",
+      "completed": "المكتملة",
+      "cancelled": "الملغاة"
+    },
+    "status": {
+      "confirmed": "مؤكد",
+      "pending": "قيد الانتظار",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    },
+    "notes": "ملاحظات",
+    "viewProvider": "عرض المزود",
+    "cancel": "إلغاء",
+    "findProviders": "البحث عن مزودين",
+    "noBookings": "لم يتم العثور على حجوزات",
+    "empty": {
+      "upcoming": {
+        "title": "لا توجد حجوزات قادمة",
+        "description": "ليس لديك أي حجوزات خدمة قادمة"
+      },
+      "completed": {
+        "title": "لا توجد حجوزات مكتملة",
+        "description": "لم تكمل أي حجوزات بعد"
+      },
+      "cancelled": {
+        "title": "لا توجد حجوزات ملغاة",
+        "description": "ليس لديك أي حجوزات ملغاة"
+      }
+    },
+    "bookingConfirm": {
+      "title": "حجز الخدمة",
+      "step1": "اختر الخدمة",
+      "step2": "اختر التاريخ والوقت",
+      "step3": "طريقة الدفع",
+      "step4": "تأكيد",
+      "selectService": "اختر خدمة",
+      "chooseDateTime": "اختر التاريخ والوقت",
+      "date": "التاريخ",
+      "availableSlots": "الأوقات المتاحة",
+      "additionalNotes": "ملاحظات إضافية",
+      "notesPlaceholder": "تعليمات أو متطلبات خاصة...",
+      "paymentMethod": "طريقة الدفع",
+      "savedPaymentMethods": "طرق الدفع المحفوظة",
+      "addPaymentMethod": "إضافة طريقة دفع",
+      "orderSummary": "ملخص الطلب",
+      "serviceFee": "رسوم الخدمة",
+      "total": "الإجمالي",
+      "securePayment": "دفع آمن",
+      "securePaymentDesc": "معلومات الدفع الخاصة بك مشفرة وآمنة.",
+      "confirmBooking": "تأكيد الحجز",
+      "reviewDetails": "راجع التفاصيل قبل التأكيد",
+      "confirmAndPay": "تأكيد والدفع",
+      "bookingConfirmed": "تم تأكيد الحجز!",
+      "bookingConfirmedDesc": "تم تأكيد حجزك.",
+      "viewBookings": "عرض حجوزاتي",
+      "messageProvider": "مراسلة المزود",
+      "backToDashboard": "العودة للوحة التحكم"
+    }
+  },
+  "estimates": {
+    "title": "تقديراتي",
+    "subtitle": "عرض وإدارة تقديراتك المحفوظة",
+    "tabs": {
+      "all": "الكل",
+      "maintenance": "الصيانة",
+      "construction": "البناء"
+    },
+    "newEstimate": "تقدير جديد",
+    "filters": "الفلاتر",
+    "repair": "الإصلاح",
+    "allStatus": "جميع الحالات",
+    "status": {
+      "pending": "قيد الانتظار",
+      "accepted": "مقبول",
+      "rejected": "مرفوض"
+    },
+    "estimatesFound": "تقديرات موجودة",
+    "healthScore": "نتيجة الصحة",
+    "issues": "المشاكل",
+    "more": "المزيد",
+    "costBreakdown": "تفصيل التكاليف",
+    "products": "المنتجات",
+    "moreItems": "عناصر إضافية",
+    "findProviders": "البحث عن مزودين",
+    "noEstimates": "لم يتم العثور على تقديرات",
+    "getStarted": "ابدأ بإنشاء أول تقدير بالذكاء الاصطناعي",
+    "createEstimate": "إنشاء تقدير",
+    "viewDetails": "عرض التفاصيل",
+    "downloadPdf": "تحميل PDF"
+  },
+  "messages": {
+    "title": "الرسائل",
+    "subtitle": "تواصل مع مزودي خدماتك",
+    "unread": "غير مقروءة",
+    "searchPlaceholder": "البحث في المحادثات...",
+    "noConversations": "لم يتم العثور على محادثات",
+    "selectConversation": "اختر محادثة",
+    "selectConversationDesc": "اختر محادثة من القائمة لبدء الدردشة",
+    "typePlaceholder": "اكتب رسالة..."
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "subtitle": "ابق على اطلاع بحجوزاتك وتقديراتك ورسائلك",
+    "markAllRead": "تحديد الكل كمقروء",
+    "markAsRead": "تحديد كمقروء",
+    "viewDetails": "عرض التفاصيل",
+    "noNotifications": "لا توجد إشعارات",
+    "allCaughtUp": "أنت على اطلاع!",
+    "unread": "غير مقروءة",
+    "noTypeNotifications": "لا توجد إشعارات {type}",
+    "types": {
+      "all": "الكل",
+      "bookings": "الحجوزات",
+      "estimates": "التقديرات",
+      "messages": "الرسائل",
+      "billing": "الفواتير",
+      "system": "النظام"
+    }
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "subtitle": "إدارة إعدادات حسابك وتفضيلاتك",
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "subscription": "الاشتراك",
+      "payment": "طرق الدفع",
+      "security": "الأمان",
+      "notifications": "الإشعارات",
+      "preferences": "التفضيلات"
+    },
+    "profile": {
+      "title": "معلومات الملف الشخصي",
+      "subtitle": "تحديث معلومات حسابك",
+      "changePhoto": "تغيير الصورة",
+      "photoRequirements": "JPG, PNG. الحد الأقصى 2 ميغابايت",
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "saveChanges": "حفظ التغييرات"
+    },
+    "subscription": {
+      "title": "الاشتراك",
+      "subtitle": "إدارة خطة اشتراكك والفواتير",
+      "currentPlan": "الخطة الحالية",
+      "aiChecksUsed": "تحليلات الذكاء الاصطناعي المستخدمة",
+      "status": "الحالة",
+      "nextBilling": "الفاتورة التالية",
+      "memberSince": "عضو منذ",
+      "planFeatures": "مميزات الخطة",
+      "upgradePlan": "ترقية الخطة",
+      "cancelSubscription": "إلغاء الاشتراك",
+      "billingHistory": "سجل الفواتير"
+    },
+    "payment": {
+      "title": "طرق الدفع",
+      "subtitle": "إدارة طرق الدفع المحفوظة",
+      "default": "الافتراضي",
+      "setDefault": "تعيين كافتراضي",
+      "addNewCard": "إضافة بطاقة جديدة",
+      "cardNumber": "رقم البطاقة",
+      "expiryDate": "تاريخ الانتهاء",
+      "cvc": "رمز التحقق",
+      "nameOnCard": "الاسم على البطاقة",
+      "addCard": "إضافة البطاقة"
+    },
+    "security": {
+      "title": "إعدادات الأمان",
+      "subtitle": "إدارة كلمة المرور وتفضيلات الأمان",
+      "currentPassword": "كلمة المرور الحالية",
+      "newPassword": "كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور الجديدة",
+      "updatePassword": "تحديث كلمة المرور",
+      "twoFactor": "المصادقة الثنائية",
+      "twoFactorDesc": "أضف طبقة أمان إضافية لحسابك",
+      "activeSessions": "الجلسات النشطة",
+      "current": "الحالية"
+    },
+    "notificationPrefs": {
+      "title": "تفضيلات الإشعارات",
+      "subtitle": "اختر كيف تريد تلقي الإشعارات",
+      "email": "إشعارات البريد الإلكتروني",
+      "emailDesc": "تلقي الإشعارات عبر البريد الإلكتروني",
+      "push": "الإشعارات الفورية",
+      "pushDesc": "تلقي الإشعارات الفورية في المتصفح",
+      "sms": "إشعارات الرسائل القصيرة",
+      "smsDesc": "تلقي التنبيهات عبر الرسائل النصية",
+      "bookingUpdates": "تحديثات الحجوزات",
+      "bookingUpdatesDesc": "الإشعار بتغييرات الحجوزات",
+      "newEstimates": "تقديرات جديدة",
+      "newEstimatesDesc": "تنبيهات عندما تكون التقديرات جاهزة",
+      "messagesNotif": "الرسائل",
+      "messagesNotifDesc": "إشعارات الرسائل الجديدة",
+      "subscriptionAlerts": "تنبيهات الاشتراك",
+      "subscriptionAlertsDesc": "إشعارات الفواتير والاستخدام",
+      "marketing": "رسائل التسويق",
+      "marketingDesc": "تلقي المحتوى الترويجي"
+    },
+    "preferences": {
+      "title": "تفضيلات التطبيق",
+      "subtitle": "تخصيص تجربتك",
+      "language": "اللغة",
+      "theme": "المظهر",
+      "light": "فاتح",
+      "dark": "داكن",
+      "currency": "العملة",
+      "distanceUnit": "وحدة المسافة",
+      "kilometers": "كيلومترات",
+      "miles": "أميال",
+      "dateFormat": "تنسيق التاريخ",
+      "savePreferences": "حفظ التفضيلات"
+    }
+  },
+  "pricing": {
+    "title": "اختر خطتك",
+    "subtitle": "استفد من كامل قوة تحليل المسابح بالذكاء الاصطناعي. اختر الخطة المناسبة لك.",
+    "currentPlan": "الخطة الحالية",
+    "aiChecksUsed": "تحليلات الذكاء الاصطناعي المستخدمة هذا الشهر",
+    "left": "متبقية",
+    "monthly": "شهري",
+    "yearly": "سنوي",
+    "savePercent": "وفر 20%",
+    "mostPopular": "الأكثر شعبية",
+    "perMonth": "/شهر",
+    "perYear": "/سنة",
+    "aiAnalyses": "تحليلات الذكاء الاصطناعي",
+    "unlimited": "غير محدود",
+    "upgrade": "ترقية",
+    "downgrade": "تخفيض",
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "cancelAnytime": "هل يمكنني الإلغاء في أي وقت؟",
+      "cancelAnswer": "نعم، يمكنك إلغاء اشتراكك في أي وقت. سيستمر وصولك حتى نهاية فترة الفوترة.",
+      "runOut": "ماذا يحدث عند نفاد تحليلات الذكاء الاصطناعي؟",
+      "runOutAnswer": "ستتم مطالبتك بترقية خطتك أو الانتظار حتى تتم إعادة تعيين حصتك الشهرية.",
+      "rollover": "هل تتراكم تحليلات الذكاء الاصطناعي غير المستخدمة؟",
+      "rolloverAnswer": "لا، تتم إعادة تعيين تحليلات الذكاء الاصطناعي في بداية كل دورة فوترة.",
+      "changePlan": "كيف أغير خطتي؟",
+      "changePlanAnswer": "يمكنك ترقية أو تخفيض خطتك في أي وقت من هذه الصفحة أو إعدادات حسابك."
+    },
+    "customPlan": "هل تحتاج خطة مخصصة لعملك؟",
+    "contactSales": "تواصل مع فريق المبيعات"
+  },
+  "support": {
+    "title": "الدعم",
+    "subtitle": "كيف يمكننا مساعدتك اليوم؟",
+    "faq": "الأسئلة الشائعة",
+    "contactUs": "اتصل بنا",
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "sendMessage": "إرسال الرسالة",
+    "searchPlaceholder": "ابحث في مقالات المساعدة...",
+    "categories": {
+      "all": "جميع المواضيع",
+      "general": "عام",
+      "pricing": "الأسعار",
+      "booking": "الحجز",
+      "aiestimation": "تقدير الذكاء الاصطناعي"
+    },
+    "articlesFound": "مقالات",
+    "contact": {
+      "emailSupport": "الدعم عبر البريد الإلكتروني",
+      "emailDesc": "احصل على المساعدة عبر البريد الإلكتروني",
+      "phoneSupport": "الدعم الهاتفي",
+      "phoneDesc": "تحدث مع فريقنا",
+      "liveChat": "المحادثة المباشرة",
+      "liveChatDesc": "تحدث معنا مباشرة",
+      "startChat": "بدء المحادثة"
+    },
+    "form": {
+      "title": "اتصل بنا",
+      "subtitle": "لم تجد ما تبحث عنه؟ أرسل لنا رسالة.",
+      "namePlaceholder": "اسمك الكامل",
+      "emailPlaceholder": "عنوان بريدك الإلكتروني",
+      "subjectPlaceholder": "ما الذي يمكننا مساعدتك به؟",
+      "messagePlaceholder": "صف مشكلتك أو سؤالك..."
+    },
+    "hours": {
+      "title": "ساعات الدعم",
+      "weekdays": "الإثنين - الجمعة: 9 صباحاً - 6 مساءً",
+      "weekends": "السبت - الأحد: 10 صباحاً - 4 مساءً"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "تسجيل الدخول",
+      "subtitle": "مرحباً بعودتك! يرجى إدخال بياناتك.",
+      "welcomeBack": "مرحباً بعودتك!",
+      "welcomeDesc": "سجل الدخول لإدارة خدمات المسبح وحجوزاتك",
+      "enterEmail": "أدخل بريدك الإلكتروني",
+      "enterPassword": "أدخل كلمة المرور",
+      "rememberMe": "تذكرني",
+      "signIn": "تسجيل الدخول",
+      "noAccount": "ليس لديك حساب؟",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "features": {
+        "aiEstimates": "تقديرات الذكاء الاصطناعي",
+        "verifiedProviders": "مزودون موثقون",
+        "easyBooking": "حجز سهل"
+      }
+    },
+    "signup": {
+      "title": "إنشاء حساب",
+      "joinTitle": "انضم إلى بول ماتش",
+      "createYourAccount": "أنشئ حسابك",
+      "fullName": "الاسم الكامل",
+      "enterName": "أدخل اسمك الكامل",
+      "email": "البريد الإلكتروني",
+      "enterEmail": "أدخل بريدك الإلكتروني",
+      "password": "كلمة المرور",
+      "createPassword": "أنشئ كلمة مرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmYourPassword": "أكد كلمة المرور",
+      "agreeToTerms": "أوافق على",
+      "termsOfService": "شروط الخدمة",
+      "and": "و",
+      "privacyPolicy": "سياسة الخصوصية",
+      "createAccount": "إنشاء حساب",
+      "hasAccount": "لديك حساب بالفعل؟",
+      "passwordStrength": {
+        "weak": "ضعيفة",
+        "medium": "متوسطة",
+        "strong": "قوية"
+      },
+      "benefits": {
+        "title": "لماذا تنضم إلى بول ماتش؟",
+        "aiPowered": "تقديرات مدعومة بالذكاء الاصطناعي",
+        "aiPoweredDesc": "احصل على تقديرات تكلفة فورية ودقيقة لصيانة المسبح وبنائه.",
+        "verifiedPros": "محترفون موثقون",
+        "verifiedProsDesc": "تواصل مع متخصصين مرخصين ومؤمنين في المسابح.",
+        "easyBooking": "حجز سهل",
+        "easyBookingDesc": "احجز الخدمات وتتبع المواعيد في مكان واحد."
+      },
+      "stats": {
+        "providers": "مزود معتمد",
+        "customers": "عميل راضٍ",
+        "rating": "متوسط التقييم"
+      }
+    },
+    "forgotPassword": {
+      "title": "نسيت كلمة المرور",
+      "subtitle": "أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة التعيين.",
+      "enterEmail": "أدخل بريدك الإلكتروني",
+      "sendResetLink": "إرسال رابط إعادة التعيين",
+      "backToLogin": "العودة لتسجيل الدخول",
+      "checkEmail": "تحقق من بريدك الإلكتروني",
+      "emailSent": "لقد أرسلنا رابط إعادة التعيين إلى",
+      "resendEmail": "إعادة إرسال البريد الإلكتروني",
+      "didntReceive": "لم تستلم البريد؟"
+    },
+    "resetPassword": {
+      "title": "إعادة تعيين كلمة المرور",
+      "subtitle": "أدخل كلمة المرور الجديدة أدناه.",
+      "newPassword": "كلمة المرور الجديدة",
+      "enterNewPassword": "أدخل كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmNewPassword": "أكد كلمة المرور الجديدة",
+      "resetPassword": "إعادة تعيين كلمة المرور",
+      "requirements": {
+        "title": "متطلبات كلمة المرور",
+        "minLength": "8 أحرف على الأقل",
+        "uppercase": "حرف كبير واحد على الأقل",
+        "lowercase": "حرف صغير واحد على الأقل",
+        "number": "رقم واحد على الأقل"
+      },
+      "passwordReset": "تم إعادة تعيين كلمة المرور!",
+      "passwordResetDesc": "تم إعادة تعيين كلمة المرور بنجاح.",
+      "continueToLogin": "المتابعة لتسجيل الدخول"
+    },
+    "validation": {
+      "emailRequired": "البريد الإلكتروني مطلوب",
+      "emailInvalid": "عنوان بريد إلكتروني غير صالح",
+      "passwordRequired": "كلمة المرور مطلوبة",
+      "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل",
+      "passwordMinLength8": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+      "nameRequired": "الاسم مطلوب",
+      "confirmPasswordRequired": "يرجى تأكيد كلمة المرور",
+      "passwordsNotMatch": "كلمات المرور غير متطابقة",
+      "agreeToTermsRequired": "يجب الموافقة على الشروط",
+      "forgotPassword": "نسيت كلمة المرور؟"
+    },
+    "logout": "تسجيل الخروج"
+  },
+  "errors": {
+    "somethingWrong": "حدث خطأ ما",
+    "tryAgain": "يرجى المحاولة مرة أخرى",
+    "notFound": "غير موجود",
+    "unauthorized": "غير مصرح",
+    "networkError": "خطأ في الشبكة"
+  }
+}
